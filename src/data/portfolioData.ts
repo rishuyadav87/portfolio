@@ -157,7 +157,7 @@ export const PORTFOLIO_DATA = {
           { value: '1 cmd', label: 'Docker up' },
         ],
         codeUrl: 'https://github.com/rishuyadav87/ayushsetu',
-        liveUrl: 'https://client-rishu12.vercel.app',
+        liveUrl: 'https://client-five-zeta-32.vercel.app/',
         accentVariant: 'sage',
       },
     ] satisfies ProjectItem[],
