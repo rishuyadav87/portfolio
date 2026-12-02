@@ -176,9 +176,9 @@ export const PORTFOLIO_DATA = {
         title: 'Entrepreneurship Development Cell (EDC), NIT Durgapur',
         roleChips: ['Graphic designer', 'Web development'],
         description:
-          "Designs posters and campaign visuals for club events and contributes to the club's web development at NIT Durgapur's student-run entrepreneurship cell (hosts of E-Summit).",
+          "Designs posters and campaign visuals for club events and contributes to web development at NIT Durgapur's student-run entrepreneurship cell.",
         highlights:
-          'Examples to show: the NEET paper-leak crisis poster and the GATE 2026 promotion visuals.',
+          "Club focus: Cultivates campus startup culture and innovation through E-Summit (Eastern India's flagship entrepreneurship fest), startup expos, pitchfests, expert talks, and its Consultancy, Web Development, and Media wings.",
         buttons: [
           {
             label: 'Visit EDC',
